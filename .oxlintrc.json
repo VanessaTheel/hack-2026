@@ -1,0 +1,13 @@
+{
+  "plugins": ["react", "react-perf", "unicorn", "typescript"],
+  "env": {
+    "browser": true,
+    "node": true
+  },
+  "rules": {
+    "react/jsx-no-useless-fragment": "error",
+    "typescript/no-explicit-any": "error",
+    "unicorn/no-array-for-each": "off"
+  },
+  "ignorePatterns": ["src/routeTree.gen.ts", ".output", "dist"]
+}
